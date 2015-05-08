@@ -1,4 +1,8 @@
-# Team Roles
+# About your team
+
+The most important decision you make ahead of the event, even more important that the tools you're going to use, is who you have on your team.  It's important to have people on your team that you're already comfortable working with.  Or people that you know are easy-going / can handle conflict and adversity.  The challenge is a stressful time.  Folks need to chill.  Good communication is much more important that high skill.
+
+## Team Roles
 
 
 ## Assembling a team
