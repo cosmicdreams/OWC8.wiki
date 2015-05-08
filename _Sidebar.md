@@ -1,6 +1,6 @@
 **Key Sections**
 * [[Pregame|pregame]] (3 months out)
-* [[Assembling a team|team-roles]]
+* [[About your team|team-roles]]
 * [[Pregame|pregame]] (1 month out)
 * [[Mixer Prep|np_mixer]]
 * [[Ramp Up Frontend Developers|ramp-up]]
