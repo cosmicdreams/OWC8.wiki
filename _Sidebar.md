@@ -2,10 +2,10 @@
 * [[Pregame|pregame]] (3 months out)
 * [[Assembling a team|team]]
 * [[Pregame|pregame]] (1 month out)
-* Mixer Prep
-* Ramp Up Frontend Developers
-* Ramp Up Designers
-* Ramp Up Backend Developers
-* Ramp Up Client Liaison / Project Manager 
-* Ramp Up QA
+* [[Mixer Prep|np_mixer]]
+* [[Ramp Up Frontend Developers|ramp-up]]
+* [[Ramp Up Designers|ramp-up]]
+* [[Ramp Up Backend Developers|ramp-up]]
+* [[Ramp Up Client Liaison / Project Manager|ramp-up]]
+* [[Ramp Up QA|ramp-up]]
 * [[Pregame|pregame]] (1 week out)
