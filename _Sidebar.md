@@ -1,6 +1,6 @@
 **Key Sections**
 * [[Pregame|pregame]] (3 months out)
-* Assembling a team
+* [[Assembling a team|team]]
 * [[Pregame|pregame]] (1 month out)
 * Mixer Prep
 * Ramp Up Frontend Developers
