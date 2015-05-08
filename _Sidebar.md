@@ -6,6 +6,6 @@
 * [[Ramp Up Frontend Developers|ramp-up]]
 * [[Ramp Up Designers|ramp-up]]
 * [[Ramp Up Backend Developers|ramp-up]]
-* [[Ramp Up Client Liaison / Project Manager|ramp-up]]
+* [[Ramp Up Client Liaison / Project Manager|Ramp-Up#ramp-up-for-project-manager]]
 * [[Ramp Up QA|ramp-up]]
 * [[Pregame|pregame]] (1 week out)
