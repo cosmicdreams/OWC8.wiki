@@ -1,1 +1,1 @@
-[Ramp up|ramp-up] | [Key Gametime Blockers|breakers] | [Chain of Command|decisions]
+[[Ramp up|ramp-up]] | [[Key Gametime Blockers|breakers]] | [[Chain of Command|decisions]]
