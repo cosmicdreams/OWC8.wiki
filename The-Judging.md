@@ -8,7 +8,7 @@ That said, here are some tips:
 
 You'll have 8 minutes to present. Here's a suggested (not required) agenda:
 <ul><li>0:00-1:00: Nonprofit rep introduces their organization and key pain points of their current site</li>
-<li>1:00-3:00: Discuss your decisions & decision-making process (who are your users? what technology did you use & why?)</li>
+<li>1:00-3:00: Discuss your decisions & decision-making process (who are your users? what technology did you use & why? what were your primary objectives for the site?)</li>
 <li>3:00-5:00: If possible, give a demo the site. Be sure to highlight key functionality and design elements.</li>
 <li>5:00-6:00: If possible, demo the primary admin screens that the nonprofit will use. This is key to their success!</li>
 <li>6:00-7:00: Your progress -- what's left to do, when do you expect to deploy.</li>
