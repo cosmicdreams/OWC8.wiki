@@ -9,3 +9,4 @@
 * [[Ramp Up Client Liaison / Project Manager|Ramp-Up#ramp-up-for-project-manager]]
 * [[Ramp Up QA|ramp-up]]
 * [[Pregame|pregame]] (1 week out)
+* [[The Judging]] (at event: hours 20-24)
